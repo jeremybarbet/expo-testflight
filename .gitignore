@@ -3,6 +3,7 @@
 .DS_Store
 
 # VSCode
+#
 .vscode/
 jsconfig.json
 
@@ -31,6 +32,7 @@ project.xcworkspace
 example/ios/Pods
 
 # Ruby
+#
 example/vendor/
 
 # node.js
@@ -41,4 +43,15 @@ yarn-debug.log
 yarn-error.log
 
 # Expo
+#
 .expo/*
+
+# Yarn
+#
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
